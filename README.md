@@ -1,8 +1,8 @@
-## Hi there 👋
+## BOO! Are you scared? Don't be afraid! I won't hurt you!👋
 
 <!--
 **DeafDeveloperMax/DeafDeveloperMax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+Hi there 👋
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
